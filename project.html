@@ -1,230 +1,212 @@
 <!DOCTYPE html>
-<html lang="en" class="gr__nostalgic-css_github_io">
-
+<html lang="en">
 <head>
-    <link href="https://unpkg.com/nes.css@2.1.0/css/nes.min.css" rel="stylesheet" />
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<meta name="theme-color" content="#212529">
-	<link rel="shortcut icon" type="image/png" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<link rel="shortcut icon" sizes="196x196" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<link rel="apple-touch-icon" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<title>Shamim Ali</title>
-	<link href="./css/nes.min.css" rel="stylesheet">
-	<link href="./css/style.css" rel="stylesheet">
-	<script src="./js/vue.min.js"></script>
-	<script src="./js/dialog-polyfill.js"></script>
-	<script src="./js/highlight.js"></script>
-	<script async="" src="./js/js"></script>
-	<script>
-		window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js", new Date());gtag("config", "UA-41640153-4");
-	</script>
-	<script>
-		if (window.navigator.userAgent.toLocaleLowerCase().indexOf('trident') !== -1) {
-		        window.alert('IE is not supported on this page.')
-		      }
-	</script>
-	<link href="./NES.css - NES-style CSS Framework_files/dialog-polyfill.css" rel="stylesheet">
-  <link href="./NES.css - NES-style CSS Framework_files/highlight-theme.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
-  <link href="https://unpkg.com/nes.css/css/nes.css" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212529">
+  <meta name="description" content="Projects by Shamim Ali: recent automotive work, plus the hardware and game projects from college.">
+  <title>Side quests · Shamim Ali</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link href="css/nes-2.3.0.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
 
-<body data-gr-c-s-loaded="true">
-	<div id="nescss">
-		<header class="sticky" >
-			<div class="container" style="height: 70px;">
-				<div class="nav-brand"><a href="https://bloodrabbit51.github.io"><h1><i class="snes-jp-logo brand-logo"></i>Dr.dex</h1></a>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><canvas data-sprite="dex" data-scale="3"></canvas>Dr.dex</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#quests">Quest log</a>
+        <a href="index.html#inventory">Inventory</a>
+        <a href="project.html" class="is-here" aria-current="page">Side quests</a>
+        <a href="certification.html">Trophies</a>
+        <a class="nes-btn is-primary" href="shamim-ali-resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+      <div class="socials">
+        <a href="https://github.com/bloodrabbit51" aria-label="GitHub" title="GitHub"><i class="nes-icon github"></i></a>
+        <a href="mailto:shamimnox@gmail.com" aria-label="Email" title="Email"><i class="nes-icon gmail"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-intro">
+      <div style="flex:1">
+        <h1>Side quests</h1>
+        <div class="nes-balloon from-left read">
+          <p>Most of what I've built since 2017 runs inside cars and is closed source, so for that work you only get the summary. Under it are my college projects: robots, a smartwatch, some Unity games. I fixed the typos and otherwise left them how they were.</p>
         </div>
-        <div class="nav navbar-nav">
-            <button type="button" class="nes-btn" onclick="window.location.href='project.html'"> Projects</button>
-            <button type="button" class="nes-btn" onclick="window.location.href='certification.html'">Certification</button>
-            <button type="button" class="nes-btn" onclick="window.location.href='https://www.youtube.com/watch?v=TiXSmYhRfoU'">Resume</button>
-        </div>
-				<div class="social-buttons">
-					<div class="share"><a><i class="nes-icon steam"></i></a> <a><i class="nes-icon youtube"></i></a>  <a><i class="nes-icon facebook"></i></a>  <a><i class="nes-icon linkedin"></i></a>  <a><i class="nes-icon github"></i></a>
-					</div>
-				</div>
-			</div>
-		</header>
-		<div class="container">
-      <main class="main-content">
-          <div class="nes-container with-title"><p class="title"><span class="nes-text is-primary">ELECTRONICS HOBBY PROJECTS</span></p>
+      </div>
+      <canvas class="mascot" data-sprite="crab" data-scale="6" data-flip></canvas>
+    </section>
 
+    <!-- ============ MAIN QUESTS ============ -->
+    <section class="section">
+      <div class="section-head">
+        <span class="num">A</span>
+        <h2>Main quests</h2>
+        <span class="hint">Work projects. No source code, but I'm happy to talk about the design.</span>
+      </div>
 
+      <div class="cards">
+        <article class="card nes-container">
+          <div class="shot-sprite"><canvas data-sprite="chip" data-scale="9"></canvas></div>
+          <p class="stamp">QORIX · 2024 – NOW</p>
+          <h3>Edge AI Service Layer</h3>
+          <div class="read"><p>A Rust/C++ library that lets diagnostic and vehicle-function apps run AI models on the device. The models live in a separate Model Manager, and the apps talk to it over iceoryx2 shared memory. I designed the wire protocol and the hard part, which is what happens when something fails: deadlines, heartbeats, reconnects, exactly-once results.</p></div>
+          <div class="tags"><span class="tag">Rust</span><span class="tag">C++</span><span class="tag">iceoryx2</span><span class="tag">Adaptive AUTOSAR</span></div>
+          <p class="closed">&#9632; closed source</p>
+        </article>
 
+        <article class="card nes-container">
+          <div class="shot-sprite"><canvas data-sprite="lock" data-scale="9"></canvas></div>
+          <p class="stamp">QORIX · 2024 – NOW</p>
+          <h3>Adaptive AUTOSAR security stack</h3>
+          <div class="read"><p>SecOC, IdsM and the firewall, designed from scratch and integrated with SOME/IP, IPC and the other functional clusters. SecOC and IdsM have Rust cores behind standard C++ interfaces, joined by a thin C ABI. SecOC does freshness, MAC checks and replay protection through ara::crypto. IdsM filters security events and reports them to the IdsR.</p></div>
+          <div class="tags"><span class="tag">Rust</span><span class="tag">C++</span><span class="tag">SecOC</span><span class="tag">IdsM</span><span class="tag">SOME/IP</span></div>
+          <p class="closed">&#9632; closed source</p>
+        </article>
 
-            <div class="nes-container is-rounded">
-            <p>Home automation (IOT)</p>
-            <div style="width: 30%; float:left;">
-            <img data-src="images/projects/home_auto.png" alt="" class="is-large" src="images/projects/home_auto.png">
-            </div>
+        <article class="card nes-container">
+          <div class="shot-sprite"><canvas data-sprite="scroll" data-scale="9"></canvas></div>
+          <p class="stamp">ZF · 2019 – 2021</p>
+          <h3>ARXML rule language</h3>
+          <div class="read"><p>A small DSL for writing checks against AUTOSAR ARXML files, built with Xtext inside an Eclipse RCP tool. I wrote the grammar, the scoping that resolves references against the loaded model, a type checker, and an Xtend generator that compiles every rule file into Java. The language side of this job is still my favourite part.</p></div>
+          <div class="tags"><span class="tag">Xtext</span><span class="tag">EMF</span><span class="tag">Xtend</span><span class="tag">Artop</span></div>
+          <p class="closed">&#9632; closed source</p>
+        </article>
 
-            <div style="width: 70%; overflow: hidden; text-align: center;">
-            <p>Aim of the project is to design Central home control and
-            monitoring system using an embedded microprocessor and microcontroller, with
-            IP connectivity for accessing and controlling devices and appliances using android
-            application and through a website. This whole system is linked with a personal
-            assistant Alexa by adding it with custom skillsets. Keyless entry is designed with
-            existing Bluetooth devices such as mi band (tested), fitbit etc.</p>
-            <small><b>Raspberry Pi, Nodejs, Esp8266</b></small>
-            <button type="button" class="nes-btn is-error" onclick="window.location.href='https://www.youtube.com/watch?v=TiXSmYhRfoU'">Watch Demo</button>
-            </div>
-            </div>
+        <article class="card nes-container">
+          <div class="shot-sprite"><canvas data-sprite="car" data-scale="8"></canvas></div>
+          <p class="stamp">KPIT · 2017 – 2019</p>
+          <h3>Virtual diagnostic platform</h3>
+          <div class="read"><p>A way to try out AUTOSAR diagnostics without the hardware: a Node.js backend, a web GUI and a live view of the CAN frames going by.</p></div>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">CAN</span><span class="tag">AUTOSAR</span></div>
+          <p class="closed">&#9632; closed source</p>
+        </article>
+      </div>
+    </section>
 
-                        <p><br/></p>
+    <!-- ============ HARDWARE ============ -->
+    <section class="section">
+      <div class="section-head">
+        <span class="num">B</span>
+        <h2>Hardware, 2014 – 2017</h2>
+        <span class="hint">College years. Lots of solder, very little sleep.</span>
+      </div>
 
-            <div class="nes-container is-rounded">
-  <p>Smart Watch</p>
-  <div style="width: 30%; float:left;">
-    <img data-src="images/projects/das.png" alt="" class="is-large" src="images/projects/das.jpg">
-</div>
-
-<div style="width: 70%; overflow: hidden; text-align: center;">
-  <p>This digital clock was built on Arduino using the Nokia 5110 display module which can be connected
-    using Android smartphone (using Bluetooth HC-05) and has the following features such as music
-    player control, email notification, weather data and Alarm sync.</p>
-  <small><b>Arduino, Android, HC-05 Bluetooth</b></small>
-  <button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Arduino/tree/master/Smartwatch'">Source Code</button>
-  <button type="button" class="nes-btn is-error" onclick="window.location.href='https://www.youtube.com/watch?v=SaScEVWQ6XI&feature=youtu.be'">Watch Demo</button>
-</div>
-</div>
-
-
-
-<p><br/></p>
-
-<div class="nes-container is-rounded">
-<p>Voice Controlled Robot</p>
-<div style="width: 30%; float:left;">
-<img data-src="images/projects/m-bot.png" alt="" class="is-large" src="images/projects/m-bot.jpg">
-</div>
-
-<div style="width: 70%; overflow: hidden; text-align: center;">
-<p>SThe voice was translated using the google Api and then transmitted by Bluetooth HC-05 to the arduino and the bot performs the actions accordingly. The Android was also designing was done using android studio.</p>
-<small><b>Arduino, Android, HC-05 Bluetooth</b></small>
-<button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Arduino/tree/master/Voicecontrolled%20bot'">Source Code</button>
-<button type="button" class="nes-btn is-error" onclick="window.location.href='https://www.youtube.com/watch?v=JfVLKwn4QYo&feature=youtu.be'">Watch Demo</button>
-</div>
-</div>
-
-<p><br/></p>
-
-<div class="nes-container is-rounded">
-<p>Smart traffic light</p>
-<div style="width: 30%; float:left;">
-<img data-src="images/projects/m-traffic.png" alt="" class="is-large" src="images/projects/m-traffic.png">
-</div>
-
-<div style="width: 70%; overflow: hidden; text-align: center;">
-<p>Road sensors are used and the traffic lights changes accordingly. Walk lights are also used.Created using state machines. </p>
-<small><b>TEXAS LAUNCHPAD TM4C123, Keil</b></small>
-<button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Arduino/tree/master/Voicecontrolled%20bot'">Source Code</button>
-<button type="button" class="nes-btn is-error" onclick="window.location.href='https://www.youtube.com/watch?v=3_TjtClY1tE&feature=youtu.be'">Watch Demo</button>
-</div>
-</div>
-
-<p><br/></p>
-
-<div class="nes-container is-rounded">
-<p>Infortainment System</p>
-<div style="width: 30%; float:left;">
-<img data-src="images/projects/m-obd.jpg" alt="" class="is-large" src="images/projects/m-obd.jpg">
-</div>
-
-<div style="width: 70%; overflow: hidden; text-align: center;">
-<p>This is a low cost system( made on raspberry pi) which gets data from the vehicle OBD ports and transmits this to the servers. This system can be attached to any vehicle and the data can be displayed to the driver and third party.</p>
-<small><b>Beaglebone, Python</b></small>
-<button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Arduino/tree/master/Voicecontrolled%20bot'">Source Code</button>
-</div>
-</div>
-
-
-
-
+      <div class="cards">
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/home_auto.png" alt="Home automation project" loading="lazy">
+          <h3>Home automation (IoT)</h3>
+          <div class="read"><p>A central home control and monitoring system on an embedded processor and microcontroller, with IP connectivity, so you could control appliances from an Android app or a website. I hooked it up to Alexa with custom skills, and added keyless entry using Bluetooth devices you already wear, like a Mi Band (tested) or a Fitbit.</p></div>
+          <div class="tags"><span class="tag">Raspberry Pi</span><span class="tag">Node.js</span><span class="tag">ESP8266</span></div>
+          <div class="btns">
+            <a class="nes-btn is-error" href="https://www.youtube.com/watch?v=TiXSmYhRfoU">&#9654; Demo</a>
           </div>
+        </article>
 
-          <p><br/>
-            <br/>
-            <br/>
-          </p>
-
-          <div class="nes-container with-title"><p class="title"><span class="nes-text is-primary">GAME DEVELOPMENT PROJECTS</span></p>
-            <div class="nes-container is-rounded">
-          <p>Andriod Space Shooter</p>
-          <div style="width: 30%; float:left;">
-          <img data-src="images/projects/m-spaceimpact.jpg" alt="" class="is-large" src="images/projects/m-spaceimpact.jpg">
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/das.jpg" alt="Arduino smartwatch" loading="lazy">
+          <h3>Smartwatch</h3>
+          <div class="read"><p>A digital watch on an Arduino with a Nokia 5110 display. It paired with an Android phone over Bluetooth (HC-05) for music controls, email notifications, weather and alarm sync.</p></div>
+          <div class="tags"><span class="tag">Arduino</span><span class="tag">Android</span><span class="tag">HC-05</span></div>
+          <div class="btns">
+            <a class="nes-btn is-success" href="https://github.com/bloodrabbit51/Arduino/tree/master/Smartwatch">Source</a>
+            <a class="nes-btn is-error" href="https://www.youtube.com/watch?v=SaScEVWQ6XI">&#9654; Demo</a>
           </div>
+        </article>
 
-          <div style="width: 70%; overflow: hidden; text-align: center;">
-          <p>This game was designed for android platform and has multi touch support.
-            This is a Space shooter game in which the enemy spaceships come randomly and
-            the player has to shoot them down for which the player gets 150 points.The player has some specific heath and will die
-             after getting 4 hits from enemy spaceship.The game also has shooting animations</p>
-          <small><b>Andriod, Unity 3d, JavaScript</b></small>
-          <button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/SpaceImpact'">Source Code</button>
-          <button type="button" class="nes-btn is-error" onclick="window.location.href='https://www.youtube.com/watch?v=rg4DwbE3FQk&feature=youtu.be'">Watch Demo</button>
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-bot.png" alt="Voice controlled robot" loading="lazy">
+          <h3>Voice-controlled robot</h3>
+          <div class="read"><p>Speak to an Android app, which turns your voice into text with the Google API and sends the command over Bluetooth to the Arduino, and the bot does it. I designed the Android app in Android Studio too.</p></div>
+          <div class="tags"><span class="tag">Arduino</span><span class="tag">Android</span><span class="tag">HC-05</span></div>
+          <div class="btns">
+            <a class="nes-btn is-success" href="https://github.com/bloodrabbit51/Arduino/tree/master/Voicecontrolled%20bot">Source</a>
+            <a class="nes-btn is-error" href="https://www.youtube.com/watch?v=JfVLKwn4QYo">&#9654; Demo</a>
           </div>
+        </article>
+
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-traffic.png" alt="Smart traffic light" loading="lazy">
+          <h3>Smart traffic light</h3>
+          <div class="read"><p>Road sensors drive the lights, with walk signals too. All of it is a state machine on an ARM Cortex-M4, which turned out to be good practice for AUTOSAR.</p></div>
+          <div class="tags"><span class="tag">TI TM4C123</span><span class="tag">Keil</span></div>
+          <div class="btns">
+            <a class="nes-btn is-error" href="https://www.youtube.com/watch?v=3_TjtClY1tE">&#9654; Demo</a>
           </div>
+        </article>
 
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-obd.jpg" alt="OBD vehicle data system" loading="lazy">
+          <h3>OBD infotainment box</h3>
+          <div class="read"><p>A cheap box that reads data from a vehicle's OBD port and sends it to a server, so the driver and third parties can see it. It fits any car.</p></div>
+          <div class="tags"><span class="tag">BeagleBone</span><span class="tag">Python</span><span class="tag">OBD-II</span></div>
+        </article>
+      </div>
+    </section>
 
-          <p><br/></p>
+    <!-- ============ GAMES ============ -->
+    <section class="section">
+      <div class="section-head">
+        <span class="num">C</span>
+        <h2>Mini games</h2>
+        <span class="hint">Made in Unity. This is why the site looks like an NES.</span>
+      </div>
 
-          <div class="nes-container is-rounded">
-          <p>Block Breaker</p>
-          <div style="width: 30%; float:left;">
-          <img data-src="images/projects/m-blockbreaker.jpg" alt="" class="is-large" src="images/projects/m-blockbreaker.jpg">
+      <div class="cards">
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-spaceimpact.jpg" alt="Space shooter game" loading="lazy">
+          <h3>Android space shooter</h3>
+          <div class="read"><p>Enemy ships spawn at random, each kill is worth 150 points, and four hits end your run. It has multi-touch controls and shooting animations.</p></div>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">Android</span><span class="tag">UnityScript</span></div>
+          <div class="btns">
+            <a class="nes-btn is-success" href="https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/SpaceImpact">Source</a>
+            <a class="nes-btn is-error" href="https://www.youtube.com/watch?v=rg4DwbE3FQk">&#9654; Demo</a>
           </div>
+        </article>
 
-          <div style="width: 70%; overflow: hidden; text-align: center;">
-          <p>this was designed for windows standalone platform and has keyboard controls.
-            Resolution 800*600 This is a simple game in which we have to break all the blocks with the ball and not let the ball fall off the controller platform.The blocks are of three types i.e destroyed with 1,2 and 3 hits.
-            In this game the scripting was done using C# and the game assets were designed using Adobe illustrator.</p>
-          <small><b>Unity 3d, c#, Illustrator</b></small>
-          <button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/Block%20Breaker'">Source Code</button>
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-blockbreaker.jpg" alt="Block Breaker game" loading="lazy">
+          <h3>Block Breaker</h3>
+          <div class="read"><p>Keep the ball off the floor and break every block. Blocks take one, two or three hits. Scripted in C#, art drawn in Illustrator, Windows standalone at 800×600.</p></div>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Illustrator</span></div>
+          <div class="btns">
+            <a class="nes-btn is-success" href="https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/Block%20Breaker">Source</a>
           </div>
+        </article>
+
+        <article class="card nes-container">
+          <img class="shot" src="images/projects/m-pingpong.jpg" alt="Ping Pong game" loading="lazy">
+          <h3>Ping Pong</h3>
+          <div class="read"><p>Two players sharing one keyboard, each with their own score. C# scripts, sprites drawn in Photoshop. Friendships were tested.</p></div>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Photoshop</span></div>
+          <div class="btns">
+            <a class="nes-btn is-success" href="https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/ping_pong">Source</a>
           </div>
+        </article>
 
-          <p><br/></p>
+        <article class="card nes-container" style="background:var(--paper-2)">
+          <div class="shot-sprite"><canvas data-sprite="pad" data-scale="9"></canvas></div>
+          <h3>Next game: ???</h3>
+          <div class="read"><p>Maybe something in Rust. Maybe I'll finish it this time. No promises.</p></div>
+        </article>
+      </div>
+    </section>
 
-          <div class="nes-container is-rounded">
-          <p>Ping Pong</p>
-          <div style="width: 30%; float:left;">
-          <img data-src="images/projects/m-pingpong.jpg" alt="" class="is-large" src="images/projects/m-pingpong.jpg">
-          </div>
+  </main>
 
-          <div style="width: 70%; overflow: hidden; text-align: center;">
-          <p>This ping pong 2D game was made on Unity 3d IDE. This game is designed for windows Standalone platform.
-            This is a two player game in which both the players used the same keyboard to control their respective platforms and individual scores are recorded accordingly.
-            The scripting of the game was done on C# language. The Sprites were made on photoshop.</p>
-          <small><b>Unity 3d, c#, Illustrator</b></small>
-          <button type="button" class="nes-btn is-success" onclick="window.location.href='https://github.com/bloodrabbit51/Unity3d-Projects/tree/master/ping_pong'">Source Code</button>
-          </div>
-          </div>
+  <footer class="site-footer">
+    <p>&copy; 2019 – 2026 · Shamim Ali<br>
+      <a href="index.html">&#9664; back to the title screen</a></p>
+  </footer>
 
-          <p><br/></p>
-
-
-          </div>
-
-      </main>
-			<footer>
-				<p><span>©2019</span> Created By Shamim Ali
-				</p>
-			</footer>
-		</div>
-	</div>
-	<script src="./NES.css - NES-style CSS Framework_files/script.js.download"></script>
-	<script>
-		const h = document.querySelector('head');
-		    ['./lib/dialog-polyfill.css', './lib/highlight-theme.css'].forEach(a => {
-		      const l = document.createElement('link');
-		      l.href = a;
-		      l.rel = 'stylesheet';
-		      h.appendChild(l);
-		    })
-	</script>
-</body><span class="gr__tooltip"><span class="gr__tooltip-content"></span><i class="gr__tooltip-logo"></i><span class="gr__triangle"></span></span>
-
+  <script src="js/site.js"></script>
+</body>
 </html>

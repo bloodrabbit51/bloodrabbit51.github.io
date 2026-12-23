@@ -1,111 +1,394 @@
 <!DOCTYPE html>
-<html lang="en" class="gr__nostalgic-css_github_io">
-
+<html lang="en">
 <head>
-    <link href="https://unpkg.com/nes.css@2.1.0/css/nes.min.css" rel="stylesheet" />
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<meta name="theme-color" content="#212529">
-	<link rel="shortcut icon" type="image/png" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<link rel="shortcut icon" sizes="196x196" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<link rel="apple-touch-icon" href="https://nostalgic-css.github.io/NES.css/favicon.png">
-	<title>Shamim Ali</title>
-	<link href="./css/nes.min.css" rel="stylesheet">
-	<link href="./css/style.css" rel="stylesheet">
-	<script src="./js/vue.min.js"></script>
-	<script src="./js/dialog-polyfill.js"></script>
-	<script src="./js/highlight.js"></script>
-	<script async="" src="./js/js"></script>
-	<script>
-		window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js", new Date());gtag("config", "UA-41640153-4");
-	</script>
-	<script>
-		if (window.navigator.userAgent.toLocaleLowerCase().indexOf('trident') !== -1) {
-		        window.alert('IE is not supported on this page.')
-		      }
-	</script>
-	<link href="./NES.css - NES-style CSS Framework_files/dialog-polyfill.css" rel="stylesheet">
-  <link href="./NES.css - NES-style CSS Framework_files/highlight-theme.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
-  <link href="https://unpkg.com/nes.css/css/nes.css" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212529">
+  <meta name="description" content="Shamim Ali: software architect in automotive. Adaptive AUTOSAR, Rust and C++ security and middleware, DSLs and code generators.">
+  <title>Shamim Ali · Dr.dex</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link href="css/nes-2.3.0.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
 
-<body data-gr-c-s-loaded="true">
-	<div id="nescss">
-		<header class="sticky" >
-			<div class="container" style="height: 70px;">
-		<div class="nav-brand"><a href="https://bloodrabbit51.github.io"><h1><i class="snes-jp-logo brand-logo"></i>Dr.dex</h1></a>
-        </div>
-        <div class="nav navbar-nav">
-          <button type="button" class="nes-btn" onclick="window.location.href='project.html'"> Projects</button>
-          <button type="button" class="nes-btn" onclick="window.location.href='certification.html'">certification</button>
-          <button type="button" class="nes-btn" onclick="window.location.href='https://www.youtube.com/watch?v=TiXSmYhRfoU'">Resume</button>
-        </div>
-				<div class="social-buttons">
-					<div class="share"><a><i class="nes-icon steam"></i></a> <a><i class="nes-icon youtube"></i></a>  <a><i class="nes-icon gmail"></i></a>  <a><i class="nes-icon linkedin"></i></a>  <a><i class="nes-icon github"></i></a>
-					</div>
-				</div>
-			</div>
-		</header>
-		<div class="container">
-      <main class="main-content">
-          <div class="nes-container is-dark with-title"><p class="title"><span class="nes-text is-primary">CODE EDITOR<span></p>
-             <p><span class="nes-text is-success">from</span> Passion <span class="nes-text is-error">import</span> Automotive, AI, Embedded, Games <br />
-              <span class="nes-text is-success">from</span> Creativity <span class="nes-text is-error">import</span> Designing, Drawing, Photography <br/>
-            </p>
-              <p>
-              <span class="nes-text is-success">typedef</span> <span class="nes-text is-warning">enum</span><br/>
-              {<br/>
-                &nbsp Name[] = <span class="nes-text is-error">"Shamim Ali"</span> <br/>
-                &nbsp BornOn[] = <span class="nes-text is-error">"March 5, 1995"<span> <br/>
-              }<span class="nes-text is-warning">AboutMe</span>;<br/>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><canvas data-sprite="dex" data-scale="3"></canvas>Dr.dex</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#quests">Quest log</a>
+        <a href="#inventory">Inventory</a>
+        <a href="project.html">Side quests</a>
+        <a href="certification.html">Trophies</a>
+        <a class="nes-btn is-primary" href="shamim-ali-resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+      <div class="socials">
+        <a href="https://github.com/bloodrabbit51" aria-label="GitHub" title="GitHub"><i class="nes-icon github"></i></a>
+        <a href="mailto:shamimnox@gmail.com" aria-label="Email" title="Email"><i class="nes-icon gmail"></i></a>
+      </div>
+    </div>
+  </header>
 
-              <p>
-                  <span class="nes-text is-success">Skills</span> = { <br/>
-                    &nbsp <span class="nes-text is-error">'Automotive'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Embedded C'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'AUTOSAR'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'KPIT KSAR'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Python'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Xtend'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Matlab'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'CAN'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Data Science using python'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Machine Learning'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'IBM tools'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Nodejs'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Html and css'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Javascript'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Raspberry pi'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Arduino'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Cortex M4'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Aftereffects'</span>, <br/>
-                    &nbsp <span class="nes-text is-error">'Illustrator'</span> <br/>
-                }<br/>
-              </p>
-              <p>
-                <span class="nes-text is-primary">console</span>.<span class="nes-text is-warning">log</span>(<span class="nes-text is-error">"Life is very short..."</span>)
-              </p>
-            </p>
+  <main class="wrap">
+
+    <!-- ============ TITLE SCREEN ============ -->
+    <section class="title-screen" id="start">
+      <div class="crt">
+        <p class="boot" id="boot">&gt; LOADING SAVE FILE ... DRDEX_2019.SAV<br>&gt; LAST PLAYED: 7 YEARS AGO<br>&gt; APPLYING PATCH v2.0 ... OK</p>
+        <h1 class="game-title">SHAMIM<br>ALI</h1>
+        <p class="subtitle">I build the software inside cars. These days that means <b>Rust</b>, <b>C++</b> and a lot of <b>AUTOSAR</b>.</p>
+        <a class="press-start" href="#about">PRESS START</a>
+        <div class="road">
+          <canvas data-sprite="car" data-scale="4"></canvas>
+          <span class="flag">EST. 2017</span>
+        </div>
+      </div>
+
+      <aside class="player-card nes-container with-title">
+        <p class="title">PLAYER 1</p>
+        <ul class="stat-list">
+          <li><span class="k">CLASS</span><span class="v">Software Architect</span></li>
+          <li><span class="k">GUILD</span><span class="v">Qorix · since 03/2024</span></li>
+          <li><span class="k">XP</span><span class="v">About 9 years of automotive software</span></li>
+          <li><span class="k">MAIN</span><span class="v">Rust, C++</span></li>
+          <li><span class="k">ALT</span><span class="v">Java / Xtend, Python, C</span></li>
+          <li><span class="k">BASE</span><span class="v">India</span></li>
+          <li><span class="k">QUEST</span><span class="v">A role where I own the design and still write the code</span></li>
+        </ul>
+        <div class="mini-label"><span>LIVES</span><span class="dim">x3</span></div>
+        <div>
+          <canvas data-sprite="heart" data-scale="4"></canvas>
+          <canvas data-sprite="heart" data-scale="4"></canvas>
+          <canvas data-sprite="heart" data-scale="4"></canvas>
+        </div>
+        <div class="mini-label"><span>DEUTSCH</span><span class="dim">loading...</span></div>
+        <progress class="nes-progress is-warning" value="28" max="100" aria-label="German, still learning"></progress>
+      </aside>
+    </section>
+
+    <!-- ============ ABOUT / CODE EDITOR ============ -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>About me</h2>
+        <span class="hint">I kept the 2019 version. Click the other tab if you're curious.</span>
+      </div>
+
+      <div class="editor">
+        <div class="editor-tabs" role="tablist" aria-label="About me, then and now">
+          <button role="tab" id="tab-2026" aria-controls="pane-2026" aria-selected="true" data-status="about_me.rs · rustc: 0 warnings (I checked)">about_me.rs <span style="color:var(--green)">· 2026</span></button>
+          <button role="tab" id="tab-2019" aria-controls="pane-2019" aria-selected="false" data-status="about_me.c · compiles in 0 languages">about_me.c <span style="color:#969da3">· 2019</span></button>
+          <span class="spacer"></span>
+          <span class="dots" aria-hidden="true">&#9632; &#9632; &#9632;</span>
+        </div>
+
+        <div class="editor-body" id="pane-2026" role="tabpanel" aria-labelledby="tab-2026">
+<div class="gutter"></div><pre class="code"><span class="cm">// about_me.rs: seven years later, rewritten in a language with a borrow checker.</span>
+<span class="kw">use</span> passion::{automotive, security, edge_ai, compilers, games};
+<span class="kw">use</span> creativity::{sketching, videography, photography};
+
+<span class="kw">pub struct</span> <span class="ty">AboutMe</span> {
+    name: &amp;<span class="kw">'static</span> <span class="ty">str</span>,
+    role: &amp;<span class="kw">'static</span> <span class="ty">str</span>,
+    shipping_since: <span class="ty">u16</span>,
+}
+
+<span class="kw">pub const</span> <span class="ty">ME</span>: <span class="ty">AboutMe</span> = <span class="ty">AboutMe</span> {
+    name: <span class="st">"Shamim Ali"</span>,
+    role: <span class="st">"Software Architect @ Qorix"</span>,
+    shipping_since: <span class="fn">2017</span>,
+};
+
+<span class="kw">pub const</span> <span class="ty">SKILLS</span>: &amp;[&amp;<span class="ty">str</span>] = &amp;[
+    <span class="st">"Adaptive AUTOSAR"</span>, <span class="st">"Classic AUTOSAR"</span>, <span class="st">"SecOC"</span>, <span class="st">"IdsM"</span>,
+    <span class="st">"Rust"</span>, <span class="st">"C++"</span>, <span class="st">"C"</span>, <span class="st">"Java"</span>, <span class="st">"Xtend"</span>, <span class="st">"Python"</span>,
+    <span class="st">"iceoryx2"</span>, <span class="st">"Xtext / EMF"</span>, <span class="st">"Artop"</span>, <span class="st">"Bazel"</span>, <span class="st">"CMake"</span>,
+    <span class="st">"Docker"</span>, <span class="st">"CI/CD"</span>, <span class="st">"agentic AI workflows"</span>,
+];
+
+<span class="kw">fn</span> <span class="fn">main</span>() {
+    <span class="fn">println!</span>(<span class="st">"Life is very short..."</span>);
+    <span class="cm">// still true. 2019-me got that one right.</span>
+}<span class="caret"></span></pre>
+        </div>
+
+        <div class="editor-body" id="pane-2019" role="tabpanel" aria-labelledby="tab-2019" hidden>
+<div class="gutter"></div><pre class="code"><span class="cm">// about_me.c (untouched since 2019). Python, C and JS in one file. It was a vibe.</span>
+<span class="kw">from</span> Passion <span class="st">import</span> Automotive, AI, Embedded, Games
+<span class="kw">from</span> Creativity <span class="st">import</span> Designing, Drawing, Photography
+
+<span class="kw">typedef</span> <span class="ty">enum</span>
+{
+   Name[] = <span class="st">"Shamim Ali"</span>
+   BornOn[] = <span class="st">"March 5, 1995"</span>
+}<span class="ty">AboutMe</span>;
+
+<span class="kw">Skills</span> = {
+   <span class="st">'Automotive'</span>, <span class="st">'Embedded C'</span>, <span class="st">'AUTOSAR'</span>, <span class="st">'KPIT KSAR'</span>,
+   <span class="st">'Python'</span>, <span class="st">'Xtend'</span>, <span class="st">'Matlab'</span>, <span class="st">'CAN'</span>,
+   <span class="st">'Data Science using python'</span>, <span class="st">'Machine Learning'</span>,
+   <span class="st">'IBM tools'</span>, <span class="st">'Nodejs'</span>, <span class="st">'Html and css'</span>, <span class="st">'Javascript'</span>,
+   <span class="st">'Raspberry pi'</span>, <span class="st">'Arduino'</span>, <span class="st">'Cortex M4'</span>,
+   <span class="st">'Aftereffects'</span>, <span class="st">'Illustrator'</span>
+}
+
+<span class="fn">console</span>.<span class="ty">log</span>(<span class="st">"Life is very short..."</span>)</pre>
+        </div>
+
+        <div class="editor-status">
+          <span id="editor-file">about_me.rs · rustc: 0 warnings (I checked)</span>
+          <span class="ok">&#9632; UTF-8 · LF · Press Start 2P</span>
+        </div>
+      </div>
+
+      <div class="about-note">
+        <div class="nes-balloon from-right read">
+          <p>I started on AUTOSAR Classic basic software and tooling, then moved into Adaptive AUTOSAR architecture. Now I design security and middleware modules and write a lot of them myself. I still really like the language side: grammars, DSLs, code generators. I want to own the design and stay close to the code.</p>
+        </div>
+        <canvas data-sprite="crab" data-scale="5" aria-label="A small pixel crab" role="img"></canvas>
+      </div>
+    </section>
+
+    <!-- ============ QUEST LOG ============ -->
+    <section class="section" id="quests">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>Quest log</h2>
+        <span class="hint">Oldest first, so you can watch the level go up.</span>
+      </div>
+
+      <div class="quest-map">
+
+        <article class="quest cleared origin">
+          <span class="node">0</span>
+          <div class="nes-container with-title">
+            <p class="title">WORLD 0 · TRAINING</p>
+            <div class="quest-top">
+              <h3>BTech, Electronics &amp; Communication<small>The LNM Institute of Information Technology, Jaipur</small></h3>
+            </div>
+            <div class="read">
+              <p>This is where I learned what a microcontroller is, and also where I built way too many robots and Unity games instead of studying. They're all still on the <a href="project.html">side quests</a> page.</p>
+            </div>
           </div>
-      </main>
-			<footer>
-				<p><span>©2019</span> Created By Shamim Ali
-				</p>
-			</footer>
-		</div>
-	</div>
-	<script src="./NES.css - NES-style CSS Framework_files/script.js.download"></script>
-	<script>
-		const h = document.querySelector('head');
-		    ['./lib/dialog-polyfill.css', './lib/highlight-theme.css'].forEach(a => {
-		      const l = document.createElement('link');
-		      l.href = a;
-		      l.rel = 'stylesheet';
-		      h.appendChild(l);
-		    })
-	</script>
-</body><span class="gr__tooltip"><span class="gr__tooltip-content"></span><i class="gr__tooltip-logo"></i><span class="gr__triangle"></span></span>
+        </article>
 
+        <article class="quest cleared">
+          <span class="node">1</span>
+          <div class="nes-container with-title">
+            <p class="title">WORLD 1-1</p>
+            <div class="quest-top">
+              <h3>Intern<small>Cyrrup Solutions</small></h3>
+              <span class="when">03/2017 – 09/2017</span>
+            </div>
+            <ul class="objectives read">
+              <li>Wrote Python on a Raspberry Pi for driver alertness, alcohol and fuel monitoring, and driving analytics.</li>
+              <li>Built a Node.js backend that turned vehicle data into reports like driver scores and fuel theft alerts.</li>
+              <li>Helped move the platform from dedicated servers to AWS.</li>
+            </ul>
+            <div class="loot"><span class="label">LOOT</span><span class="tag">Python</span><span class="tag">Raspberry Pi</span><span class="tag">Node.js</span><span class="tag">AWS</span></div>
+          </div>
+        </article>
+
+        <article class="quest cleared">
+          <span class="node">2</span>
+          <div class="nes-container with-title">
+            <p class="title">WORLD 1-2</p>
+            <div class="quest-top">
+              <h3>Senior Software Developer<small>KPIT Technologies</small></h3>
+              <span class="when">10/2017 – 12/2019</span>
+            </div>
+            <ul class="objectives read">
+              <li>Developed BSW Mode Management and Diagnostic modules for AUTOSAR R4.2.1, R4.2.2 and R4.3.1.</li>
+              <li>Designed a virtual diagnostic platform for AUTOSAR: Node.js backend, web GUI and a live view of the CAN frames.</li>
+              <li>Led the move of the AUTOSAR stack to GitLab and wrote the CI YAML for build, test and deployment.</li>
+              <li>Automated code generation, compile checks and testing in Python (an editor plus scripts).</li>
+            </ul>
+            <div class="loot"><span class="label">LOOT</span><span class="tag">Classic AUTOSAR</span><span class="tag">CAN</span><span class="tag">GitLab CI</span><span class="tag">Python</span></div>
+          </div>
+        </article>
+
+        <article class="quest cleared">
+          <span class="node">3</span>
+          <div class="nes-container with-title">
+            <p class="title">WORLD 1-3</p>
+            <div class="quest-top">
+              <h3>Senior Engineer<small>ZF India</small></h3>
+              <span class="when">12/2019 – 09/2021</span>
+            </div>
+            <ul class="objectives read">
+              <li>Built an Eclipse RCP tool that checks ARXML files against rules written in a DSL I designed with Xtext.</li>
+              <li>Wrote the grammar (lexer terminals for AUTOSAR short-name paths, parser rules with real operator precedence) on top of an Ecore AST, with custom scoping and linking against the loaded ARXML, a small type checker, and validators that flag errors in the editor.</li>
+              <li>Wrote an Xtend generator that compiles each rule file into Java checks, which run both in the tool and from the command line.</li>
+              <li>Wrapped Microsar module definitions in Java with Artop. Containerized the toolchains with Docker, automated them on Azure DevOps, and added REST APIs so ZF AUTOSAR projects could call them.</li>
+            </ul>
+            <div class="loot"><span class="label">LOOT</span><span class="tag">Xtext</span><span class="tag">EMF</span><span class="tag">Xtend</span><span class="tag">Artop</span><span class="tag">Docker</span></div>
+          </div>
+        </article>
+
+        <article class="quest cleared">
+          <span class="node">4</span>
+          <div class="nes-container with-title">
+            <p class="title">WORLD 1-4</p>
+            <div class="quest-top">
+              <h3>Senior TechLead<small>KPIT Technologies (round two)</small></h3>
+              <span class="when">09/2021 – 03/2024</span>
+            </div>
+            <ul class="objectives read">
+              <li>Owned the RTE module architecture and split it into plugins and packages so each part could be built and maintained on its own.</li>
+              <li>Designed and implemented the Sender-Receiver feature end to end, including the C code templates the generator emits.</li>
+              <li>Kept the design object oriented and SOLID, so a new AUTOSAR release meant adding features rather than rewriting.</li>
+              <li>Built automation for JUnit tests, CI/CD pipelines and documentation.</li>
+            </ul>
+            <div class="loot"><span class="label">LOOT</span><span class="tag">RTE</span><span class="tag">Java</span><span class="tag">JUnit</span><span class="tag">CI/CD</span><span class="party">PARTY 15+</span></div>
+          </div>
+        </article>
+
+        <article class="quest current">
+          <span class="node">5</span>
+          <div class="nes-container is-dark with-title">
+            <p class="title">WORLD 1-5</p>
+            <div class="quest-top">
+              <h3>Software Architect<small>Qorix · Adaptive AUTOSAR</small></h3>
+              <span class="you-are-here">&#9654; YOU ARE HERE · 03/2024 –</span>
+            </div>
+            <ul class="objectives read">
+              <li>Designed the Adaptive AUTOSAR security stack from scratch: SecOC, IdsM and the firewall, integrated with SOME/IP, IPC and the other functional clusters.</li>
+              <li>Wrote SecOC and IdsM as Rust cores behind standard Adaptive AUTOSAR C++ interfaces, joined by a thin C ABI. Freshness, MAC checks and replay protection go through <code>ara::crypto</code>.</li>
+              <li>Built the Edge AI Service Layer, a Rust/C++ library that lets diagnostic and vehicle apps run on-device AI models through a Model Manager over <code>iceoryx2</code> shared memory. I designed the wire protocol and the failure handling: deadlines, heartbeats, reconnect, exactly-once results.</li>
+              <li>Designed the ARXML data model and the Java tooling that turns it into JSON for our generators. Moved our docs to AsciiDoc, built in CI.</li>
+              <li>Set up an agentic AI workflow in my team for module development and unit testing, with prompts that come from the architecture.</li>
+            </ul>
+            <div class="loot"><span class="label">LOOT</span><span class="tag">Rust</span><span class="tag">C++</span><span class="tag">SecOC</span><span class="tag">IdsM</span><span class="tag">SOME/IP</span><span class="tag">iceoryx2</span><span class="tag">Edge AI</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ INVENTORY ============ -->
+    <section class="section" id="inventory">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2>Inventory</h2>
+        <span class="hint">Everything I've picked up so far. Some of it gets used more than the rest.</span>
+      </div>
+
+      <div class="inventory">
+        <div class="bag">
+          <h3><canvas data-sprite="crab" data-scale="2"></canvas>Languages</h3>
+          <div class="slots">
+            <span class="slot equipped">Rust</span><span class="slot equipped">C++</span><span class="slot">C</span><span class="slot">Java</span><span class="slot">Xtend</span><span class="slot">Python</span>
+          </div>
+        </div>
+        <div class="bag">
+          <h3><canvas data-sprite="lock" data-scale="2"></canvas>Automotive &amp; tech</h3>
+          <div class="slots">
+            <span class="slot equipped">AUTOSAR</span><span class="slot">Artop</span><span class="slot">Xtext</span><span class="slot">EMF</span><span class="slot">iceoryx2</span><span class="slot">Enterprise Architect</span><span class="slot">IBM DOORS</span>
+          </div>
+        </div>
+        <div class="bag">
+          <h3><canvas data-sprite="gear" data-scale="2"></canvas>Build &amp; DevOps</h3>
+          <div class="slots">
+            <span class="slot">Bazel</span><span class="slot">CMake</span><span class="slot">Conan</span><span class="slot">Maven</span><span class="slot equipped">Git</span><span class="slot">GitLab</span><span class="slot">SVN</span><span class="slot">Docker</span><span class="slot">CI/CD</span>
+          </div>
+        </div>
+        <div class="bag">
+          <h3><canvas data-sprite="chip" data-scale="2"></canvas>Embedded (the old stuff)</h3>
+          <div class="slots">
+            <span class="slot">BeagleBone</span><span class="slot">Arduino UNO R3</span><span class="slot">NodeMCU</span><span class="slot">TI TM4C123</span><span class="slot">Raspberry Pi</span>
+          </div>
+        </div>
+        <div class="bag">
+          <h3><canvas data-sprite="scroll" data-scale="2"></canvas>Editors &amp; OS</h3>
+          <div class="slots">
+            <span class="slot">Visual Studio</span><span class="slot">Eclipse</span><span class="slot">PyCharm</span><span class="slot">KSAR</span><span class="slot">Matlab</span><span class="slot equipped">Linux</span><span class="slot">Windows</span>
+          </div>
+        </div>
+        <div class="bag">
+          <h3><canvas data-sprite="pencil" data-scale="2"></canvas>Web &amp; design</h3>
+          <div class="slots">
+            <span class="slot">HTML</span><span class="slot">CSS</span><span class="slot">JavaScript</span><span class="slot">Node.js</span><span class="slot">React</span><span class="slot dim">Electron (novice)</span><span class="slot">Photoshop</span><span class="slot">After Effects</span><span class="slot">Illustrator</span>
+          </div>
+        </div>
+      </div>
+      <p class="legend"><b>E</b> = equipped, i.e. I use it pretty much every day.</p>
+    </section>
+
+    <!-- ============ OFF THE CLOCK ============ -->
+    <section class="section" id="offclock">
+      <div class="section-head">
+        <span class="num">04</span>
+        <h2>Off the clock</h2>
+      </div>
+
+      <div class="off-clock">
+        <div class="nes-container with-title">
+          <p class="title">SAVE POINTS</p>
+          <ul class="hobbies read">
+            <li><canvas data-sprite="bike" data-scale="3"></canvas>Motorcycling</li>
+            <li><canvas data-sprite="pencil" data-scale="3"></canvas>Sketching</li>
+            <li><canvas data-sprite="camera" data-scale="3"></canvas>Photography</li>
+            <li><canvas data-sprite="camera" data-scale="3" data-flip></canvas>Videography</li>
+            <li><canvas data-sprite="shuttle" data-scale="3"></canvas>Badminton</li>
+            <li><canvas data-sprite="pad" data-scale="3"></canvas>Gaming, obviously</li>
+          </ul>
+        </div>
+
+        <div class="nes-container with-title">
+          <p class="title">DIALOGUE OPTIONS</p>
+          <ul class="dialog-lines read">
+            <li><span class="greet">নমস্কার</span><span class="lvl">BENGALI · NATIVE</span></li>
+            <li><span class="greet">नमस्ते</span><span class="lvl">HINDI · FLUENT</span></li>
+            <li><span class="greet">Hello</span><span class="lvl">ENGLISH · FLUENT</span></li>
+            <li><span class="greet">Hallo, ich lerne noch&hellip;</span><span class="lvl">GERMAN · LV 1</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTINUE ============ -->
+    <section class="continue" id="contact" aria-labelledby="continue-title">
+      <h2 id="continue-title">CONTINUE?</h2>
+      <p class="count" id="continue-count" aria-live="polite">9</p>
+      <p class="read">If you're building something that runs in a car and needs an architect who still writes the code, I'd like to hear about it.</p>
+      <div class="actions">
+        <a class="nes-btn is-warning" href="mailto:shamimnox@gmail.com">YES &#9656; email me</a>
+        <a class="nes-btn" href="shamim-ali-resume.pdf" target="_blank" rel="noopener">resume.pdf</a>
+        <a class="nes-btn" href="https://github.com/bloodrabbit51">GitHub</a>
+        <button type="button" class="nes-btn is-error" id="continue-again">NO</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2019 – 2026 · Shamim Ali<br>
+      Made by hand with NES.css, two pixel fonts and too many hours drawing a crab one pixel at a time.<br>
+      <button type="button" class="linkish" id="open-patch-notes">patch notes v2.0</button> · try the Konami code</p>
+  </footer>
+
+  <dialog class="nes-dialog is-rounded" id="patch-notes">
+    <form method="dialog">
+      <p class="title">PATCH NOTES · v2.0</p>
+      <ul class="read">
+        <li><span class="patch-tag add">ADD</span> Seven years of quests (2017 → now).</li>
+        <li><span class="patch-tag add">ADD</span> Rust. The crab is here to stay.</li>
+        <li><span class="patch-tag fix">FIX</span> The resume button opens my resume. Before, it opened a YouTube video. Sorry, everyone from 2019.</li>
+        <li><span class="patch-tag fix">FIX</span> "Andriod" is now spelled "Android". Only took seven years.</li>
+        <li><span class="patch-tag fix">FIX</span> Two "source code" buttons pointed at the wrong repo. Removed them.</li>
+        <li><span class="patch-tag rm">DEL</span> Vue.js. It was loaded on every page and never used once.</li>
+        <li><span class="patch-tag rm">DEL</span> The Steam and Facebook icons, which never linked to anything.</li>
+        <li><span class="patch-tag">KNOWN</span> German is still loading.</li>
+      </ul>
+      <menu class="dialog-menu" style="padding:0;margin:0;text-align:right">
+        <button class="nes-btn is-primary">OK</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="js/site.js"></script>
+</body>
 </html>
