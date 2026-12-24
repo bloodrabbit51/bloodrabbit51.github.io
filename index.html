@@ -42,8 +42,9 @@
         <h1 class="game-title">SHAMIM<br>ALI</h1>
         <p class="subtitle">I build the software inside cars. These days that means <b>Rust</b>, <b>C++</b> and a lot of <b>AUTOSAR</b>.</p>
         <a class="press-start" href="#about">PRESS START</a>
+        <div class="hills" aria-hidden="true"></div>
         <div class="road">
-          <canvas data-sprite="car" data-scale="4"></canvas>
+          <span class="car"><canvas data-frames="car,car2" data-fps="10" data-scale="4"></canvas></span>
           <span class="flag">EST. 2017</span>
         </div>
       </div>
@@ -75,19 +76,18 @@
       <div class="section-head">
         <span class="num">01</span>
         <h2>About me</h2>
-        <span class="hint">I kept the 2019 version. Click the other tab if you're curious.</span>
+        <span class="hint">It types itself. Give it a second.</span>
       </div>
 
       <div class="editor">
-        <div class="editor-tabs" role="tablist" aria-label="About me, then and now">
+        <div class="editor-tabs" role="tablist" aria-label="About me">
           <button role="tab" id="tab-2026" aria-controls="pane-2026" aria-selected="true" data-status="about_me.rs · rustc: 0 warnings (I checked)">about_me.rs <span style="color:var(--green)">· 2026</span></button>
-          <button role="tab" id="tab-2019" aria-controls="pane-2019" aria-selected="false" data-status="about_me.c · compiles in 0 languages">about_me.c <span style="color:#969da3">· 2019</span></button>
           <span class="spacer"></span>
           <span class="dots" aria-hidden="true">&#9632; &#9632; &#9632;</span>
         </div>
 
         <div class="editor-body" id="pane-2026" role="tabpanel" aria-labelledby="tab-2026">
-<div class="gutter"></div><pre class="code"><span class="cm">// about_me.rs: seven years later, rewritten in a language with a borrow checker.</span>
+<div class="gutter"></div><pre class="code"><span class="cm">// about_me.rs: rewritten in a language with a borrow checker.</span>
 <span class="kw">use</span> passion::{automotive, security, edge_ai, compilers, games};
 <span class="kw">use</span> creativity::{sketching, videography, photography};
 
@@ -112,31 +112,8 @@
 
 <span class="kw">fn</span> <span class="fn">main</span>() {
     <span class="fn">println!</span>(<span class="st">"Life is very short..."</span>);
-    <span class="cm">// still true. 2019-me got that one right.</span>
+    <span class="cm">// still true.</span>
 }<span class="caret"></span></pre>
-        </div>
-
-        <div class="editor-body" id="pane-2019" role="tabpanel" aria-labelledby="tab-2019" hidden>
-<div class="gutter"></div><pre class="code"><span class="cm">// about_me.c (untouched since 2019). Python, C and JS in one file. It was a vibe.</span>
-<span class="kw">from</span> Passion <span class="st">import</span> Automotive, AI, Embedded, Games
-<span class="kw">from</span> Creativity <span class="st">import</span> Designing, Drawing, Photography
-
-<span class="kw">typedef</span> <span class="ty">enum</span>
-{
-   Name[] = <span class="st">"Shamim Ali"</span>
-   BornOn[] = <span class="st">"March 5, 1995"</span>
-}<span class="ty">AboutMe</span>;
-
-<span class="kw">Skills</span> = {
-   <span class="st">'Automotive'</span>, <span class="st">'Embedded C'</span>, <span class="st">'AUTOSAR'</span>, <span class="st">'KPIT KSAR'</span>,
-   <span class="st">'Python'</span>, <span class="st">'Xtend'</span>, <span class="st">'Matlab'</span>, <span class="st">'CAN'</span>,
-   <span class="st">'Data Science using python'</span>, <span class="st">'Machine Learning'</span>,
-   <span class="st">'IBM tools'</span>, <span class="st">'Nodejs'</span>, <span class="st">'Html and css'</span>, <span class="st">'Javascript'</span>,
-   <span class="st">'Raspberry pi'</span>, <span class="st">'Arduino'</span>, <span class="st">'Cortex M4'</span>,
-   <span class="st">'Aftereffects'</span>, <span class="st">'Illustrator'</span>
-}
-
-<span class="fn">console</span>.<span class="ty">log</span>(<span class="st">"Life is very short..."</span>)</pre>
         </div>
 
         <div class="editor-status">
@@ -149,7 +126,10 @@
         <div class="nes-balloon from-right read">
           <p>I started on AUTOSAR Classic basic software and tooling, then moved into Adaptive AUTOSAR architecture. Now I design security and middleware modules and write a lot of them myself. I still really like the language side: grammars, DSLs, code generators. I want to own the design and stay close to the code.</p>
         </div>
-        <canvas data-sprite="crab" data-scale="5" aria-label="A small pixel crab" role="img"></canvas>
+        <button type="button" class="crab-btn" aria-label="Poke the crab">
+          <span class="crab-says" aria-live="polite">poke me</span>
+          <canvas data-frames="crab,crab2" data-fps="4" data-scale="5"></canvas>
+        </button>
       </div>
     </section>
 
@@ -279,7 +259,7 @@
 
       <div class="inventory">
         <div class="bag">
-          <h3><canvas data-sprite="crab" data-scale="2"></canvas>Languages</h3>
+          <h3><canvas data-frames="crab,crab2" data-fps="3" data-scale="2"></canvas>Languages</h3>
           <div class="slots">
             <span class="slot equipped">Rust</span><span class="slot equipped">C++</span><span class="slot">C</span><span class="slot">Java</span><span class="slot">Xtend</span><span class="slot">Python</span>
           </div>
@@ -329,12 +309,12 @@
         <div class="nes-container with-title">
           <p class="title">SAVE POINTS</p>
           <ul class="hobbies read">
-            <li><canvas data-sprite="bike" data-scale="3"></canvas>Motorcycling</li>
-            <li><canvas data-sprite="pencil" data-scale="3"></canvas>Sketching</li>
+            <li><canvas class="bob" data-frames="bike,bike2" data-fps="8" data-scale="3"></canvas>Motorcycling</li>
+            <li><canvas class="scribble" data-sprite="pencil" data-scale="3"></canvas>Sketching</li>
             <li><canvas data-sprite="camera" data-scale="3"></canvas>Photography</li>
             <li><canvas data-sprite="camera" data-scale="3" data-flip></canvas>Videography</li>
-            <li><canvas data-sprite="shuttle" data-scale="3"></canvas>Badminton</li>
-            <li><canvas data-sprite="pad" data-scale="3"></canvas>Gaming, obviously</li>
+            <li><canvas class="rally" data-sprite="shuttle" data-scale="3"></canvas>Badminton</li>
+            <li><canvas data-frames="pad,pad2" data-fps="2" data-scale="3"></canvas>Gaming, obviously</li>
           </ul>
         </div>
 
@@ -365,29 +345,14 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2019 – 2026 · Shamim Ali<br>
-      Made by hand with NES.css, two pixel fonts and too many hours drawing a crab one pixel at a time.<br>
-      <button type="button" class="linkish" id="open-patch-notes">patch notes v2.0</button> · try the Konami code</p>
+    <p>&copy; 2019 – 2026 · Shamim Ali</p>
   </footer>
 
-  <dialog class="nes-dialog is-rounded" id="patch-notes">
-    <form method="dialog">
-      <p class="title">PATCH NOTES · v2.0</p>
-      <ul class="read">
-        <li><span class="patch-tag add">ADD</span> Seven years of quests (2017 → now).</li>
-        <li><span class="patch-tag add">ADD</span> Rust. The crab is here to stay.</li>
-        <li><span class="patch-tag fix">FIX</span> The resume button opens my resume. Before, it opened a YouTube video. Sorry, everyone from 2019.</li>
-        <li><span class="patch-tag fix">FIX</span> "Andriod" is now spelled "Android". Only took seven years.</li>
-        <li><span class="patch-tag fix">FIX</span> Two "source code" buttons pointed at the wrong repo. Removed them.</li>
-        <li><span class="patch-tag rm">DEL</span> Vue.js. It was loaded on every page and never used once.</li>
-        <li><span class="patch-tag rm">DEL</span> The Steam and Facebook icons, which never linked to anything.</li>
-        <li><span class="patch-tag">KNOWN</span> German is still loading.</li>
-      </ul>
-      <menu class="dialog-menu" style="padding:0;margin:0;text-align:right">
-        <button class="nes-btn is-primary">OK</button>
-      </menu>
-    </form>
-  </dialog>
+  <div class="hud-coins" id="hud" aria-hidden="true">
+    <canvas data-frames="coin1,coin2,coin3,coin2" data-fps="6" data-scale="3"></canvas>
+    <span>x</span><b id="coin-count">00</b>
+  </div>
+
 
   <script src="js/site.js"></script>
 </body>
