@@ -138,8 +138,65 @@
       <div class="section-head">
         <span class="num">02</span>
         <h2>Quest log</h2>
-        <span class="hint">Oldest first, so you can watch the level go up.</span>
+        <span class="hint">Play it, or scroll past and read it. Both take about two minutes.</span>
       </div>
+
+      <div class="valley-wrap">
+        <div class="valley" id="valley" tabindex="-1">
+          <canvas id="valley-canvas" role="img" aria-label="Career Valley: a small top-down game that walks through my career, one season per job"></canvas>
+
+          <div class="v-hud" aria-hidden="true">
+            <span class="v-season" id="v-season">SPRING · UNTIL 2017</span>
+            <span class="v-items" id="v-items"></span>
+          </div>
+          <div class="v-banner" id="v-banner" aria-live="polite"></div>
+          <p class="v-hint" id="v-hint" aria-live="polite"></p>
+          <button type="button" class="v-sound" id="v-sound" aria-pressed="false">SFX: OFF</button>
+
+          <div class="v-dialog" id="v-dialog" hidden>
+            <div class="nes-container is-rounded">
+              <p class="v-name" id="v-name"></p>
+              <p class="v-text" id="v-text" aria-live="polite"></p>
+              <div class="v-choices" id="v-choices"></div>
+              <span class="v-next" id="v-next" aria-hidden="true">&#9660;</span>
+            </div>
+          </div>
+
+          <div class="v-screen" id="v-start">
+            <p class="v-kicker">A VERY SHORT GAME</p>
+            <h3 class="v-title">CAREER<br>VALLEY</h3>
+            <p class="v-sub">Nine years, six seasons, no gates.<br>Walk east, talk to people, poke at things.</p>
+            <button type="button" class="nes-btn is-warning" id="v-play">&#9654; START</button>
+            <p class="v-keys"><kbd>&larr;&uarr;&darr;&rarr;</kbd> / <kbd>WASD</kbd> walk &nbsp; <kbd>E</kbd> / <kbd>SPACE</kbd> talk &nbsp; <kbd>ESC</kbd> pause</p>
+          </div>
+          <div class="v-screen v-dim" id="v-pause" hidden>
+            <p class="v-title" style="font-size:1.2rem">PAUSED</p>
+            <p class="v-sub">Click to keep walking.</p>
+          </div>
+          <div class="v-screen v-dim" id="v-end" hidden>
+            <p class="v-kicker">&#9654; YOU ARE HERE</p>
+            <h3 class="v-title" style="font-size:1.3rem">SOFTWARE ARCHITECT<br>@ QORIX</h3>
+            <p class="v-sub">Thanks for playing. The next season isn't written yet.</p>
+            <div class="v-end-btns">
+              <a class="nes-btn is-warning" href="mailto:shamimnox@gmail.com">Email me</a>
+              <button type="button" class="nes-btn" id="v-wander">Keep wandering</button>
+              <button type="button" class="nes-btn" id="v-again">Play again</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="v-pad" id="v-pad" aria-hidden="true">
+          <div class="v-dpad">
+            <button type="button" data-k="up" class="up">&#9650;</button>
+            <button type="button" data-k="left" class="left">&#9664;</button>
+            <button type="button" data-k="right" class="right">&#9654;</button>
+            <button type="button" data-k="down" class="down">&#9660;</button>
+          </div>
+          <button type="button" data-k="act" class="v-a">A</button>
+        </div>
+      </div>
+
+      <p class="v-or">&darr; or just read it, oldest first &darr;</p>
 
       <div class="quest-map">
 
@@ -355,5 +412,6 @@
 
 
   <script src="js/site.js"></script>
+  <script src="js/valley.js"></script>
 </body>
 </html>

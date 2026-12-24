@@ -986,3 +986,212 @@ dialog.nes-dialog .patch-tag.fix { color: #1769aa; }
 dialog.nes-dialog .patch-tag.rm { color: #b8432b; }
 .quest.current .loot .label { color: #969da3; }
 .boot { font-size: 12px; }
+
+/* ======================================================
+   CAREER VALLEY (the little game in the quest log)
+   ====================================================== */
+
+.valley-wrap { margin-bottom: 1.25rem; }
+.valley {
+  position: relative;
+  border: 4px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(33,37,41,.18);
+  background: #6dbb45;
+  outline: none;
+  overflow: hidden;
+  user-select: none;
+}
+.valley canvas#valley-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 960 / 624;
+  image-rendering: pixelated;
+}
+
+.v-hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: .75rem;
+  pointer-events: none;
+}
+.v-season {
+  font-size: 11px;
+  background: #fff;
+  border: 3px solid var(--ink);
+  padding: 6px 8px;
+}
+.v-items { display: flex; gap: 4px; }
+.v-slot {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #fff8d0;
+  border: 3px solid var(--ink);
+}
+.v-slot.empty { background: rgba(255,255,255,.55); border-style: dashed; }
+.v-slot b {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  font-size: 11px;
+  font-weight: normal;
+  background: var(--red);
+  color: #fff;
+  padding: 1px 3px;
+  border: 2px solid var(--ink);
+}
+
+.v-banner {
+  position: absolute;
+  top: 64px;
+  left: 50%;
+  transform: translate(-50%, -12px);
+  opacity: 0;
+  text-align: center;
+  background: var(--crt);
+  color: #fff;
+  border: 4px solid var(--ink);
+  padding: .7rem 1.1rem;
+  pointer-events: none;
+  transition: opacity .2s steps(2), transform .2s steps(2);
+  max-width: calc(100% - 2rem);
+}
+.v-banner.show { opacity: 1; transform: translate(-50%, 0); }
+.v-banner b { display: block; font-size: 12px; font-weight: normal; color: var(--yellow); margin-bottom: .4rem; }
+.v-banner span { font-family: var(--read); font-size: 20px; }
+
+.v-hint {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  margin: 0;
+  font-size: 11px;
+  background: rgba(20, 23, 26, .85);
+  color: #fff;
+  padding: 7px 9px;
+  max-width: 70%;
+  pointer-events: none;
+}
+.v-hint:empty { display: none; }
+.v-sound {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  font-family: var(--pixel);
+  font-size: 11px;
+  background: #fff;
+  border: 3px solid var(--ink);
+  padding: 5px 7px;
+  cursor: pointer;
+}
+
+.v-dialog {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  cursor: pointer;
+}
+.v-dialog .nes-container { background: #fff; margin: 0; padding: 1rem 1.25rem 1.1rem; }
+.v-name { font-size: 11px; color: #b8432b; margin: 0 0 .5rem; }
+.v-text { font-family: var(--read); font-size: 24px; line-height: 1.2; margin: 0; min-height: 2.4em; }
+.v-choices { display: flex; flex-direction: column; gap: 8px; margin-top: .75rem; align-items: flex-start; }
+.v-choices .nes-btn { font-size: 11px; text-align: left; }
+.v-next { position: absolute; right: 16px; bottom: 8px; font-size: 11px; animation: bob .6s steps(2) infinite; }
+
+.v-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: .9rem;
+  padding: 1rem;
+  background: rgba(20, 23, 26, .78);
+  color: #fff;
+}
+.v-screen[hidden] { display: none; }
+.v-dim { cursor: pointer; }
+.v-kicker { font-size: 11px; color: var(--green); margin: 0; }
+.v-title { font-size: clamp(1.4rem, 4vw, 2.6rem); line-height: 1.2; margin: 0; color: #fff; text-shadow: 4px 4px 0 var(--red); }
+.v-sub { font-family: var(--read); font-size: 22px; color: #e9ecef; margin: 0; }
+.v-keys { font-size: 11px; color: #cfd3d6; margin: 0; line-height: 2.2; }
+.v-keys kbd {
+  font-family: var(--pixel);
+  font-size: 11px;
+  background: #fff;
+  color: var(--ink);
+  padding: 2px 5px;
+  border-bottom: 3px solid #9b9b9b;
+}
+.v-end-btns { display: flex; gap: .75rem; flex-wrap: wrap; justify-content: center; }
+.v-end-btns .nes-btn { font-size: 11px; }
+
+.v-pad { display: none; }
+.v-or { text-align: center; font-family: var(--read); font-size: 20px; color: #5f5f5f; margin: 0 0 2rem; }
+
+@media (max-width: 900px), (pointer: coarse) {
+  .v-pad {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem .5rem 0;
+    touch-action: none;
+  }
+  .v-dpad {
+    display: grid;
+    grid-template-columns: repeat(3, 52px);
+    grid-template-rows: repeat(3, 52px);
+  }
+  .v-dpad button, .v-a {
+    font-family: var(--pixel);
+    font-size: 14px;
+    background: #fff;
+    border: 4px solid var(--ink);
+    box-shadow: inset -4px -4px 0 #d3d3d3;
+    touch-action: none;
+  }
+  .v-dpad button:active, .v-a:active { box-shadow: inset 4px 4px 0 #d3d3d3; }
+  .v-dpad .up { grid-column: 2; grid-row: 1; }
+  .v-dpad .left { grid-column: 1; grid-row: 2; }
+  .v-dpad .right { grid-column: 3; grid-row: 2; }
+  .v-dpad .down { grid-column: 2; grid-row: 3; }
+  .v-a { width: 72px; height: 72px; border-radius: 50%; background: var(--red); color: #fff; box-shadow: inset -4px -4px 0 #b8432b; }
+}
+
+@media (max-width: 760px) {
+  .valley { overflow: visible; }
+  .v-dialog { position: static; margin-top: 0; }
+  .v-dialog .nes-container { border-top: 0; }
+  .v-text { font-size: 21px; }
+  .v-items .v-slot { width: 26px; height: 26px; }
+  .v-items canvas { width: 14px; height: auto; }
+  .v-season { font-size: 11px; padding: 4px 5px; }
+  .v-banner { top: 50px; padding: .5rem .7rem; }
+  .v-banner span { font-size: 17px; }
+  .v-title { font-size: 1.2rem; }
+  .v-sub { font-size: 18px; }
+  .v-keys { display: none; }
+  .v-hint { max-width: 60%; }
+}
+@media (max-width: 600px) {
+  .v-season { display: none; }
+  .v-banner span { display: none; }
+  .v-banner { top: 52px; white-space: nowrap; }
+  .v-hint { font-size: 11px; max-width: 64%; line-height: 1.6; }
+}
+@media (max-width: 760px) {
+  /* keep the coin counter clear of the game's d-pad and A button */
+  .hud-coins { left: 50%; transform: translate(-50%, 120px); }
+  .hud-coins.show { transform: translate(-50%, 0); }
+}

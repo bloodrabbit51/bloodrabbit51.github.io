@@ -500,6 +500,7 @@
       if (hud) { hud.classList.remove('ding'); void hud.offsetWidth; hud.classList.add('ding'); }
     }
   }
+  window.addEventListener('pixel-coin', function () { addCoin(); });
   var quests = document.querySelectorAll('.quest');
   if (quests.length && 'IntersectionObserver' in window) {
     var qio = new IntersectionObserver(function (es) {
